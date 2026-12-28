@@ -8,6 +8,10 @@
 
     <body>
         <release version="5.11.0" date="xxxx xx, 2026" description="JS Threading, docu, WebAuthn, styling, Bugfixes">
+            <action type="add" dev="rbri" due-to="TheGuyDangerous" issue="#813">
+                WebClientOptions.setUseSystemProxyProperties() added; if enabled, the proxy is taken from the Java system
+                properties (e.g. http.proxyHost) if there is no proxy in the ProxyConfig.
+            </action>
             <action type="fix" dev="rbri">
                 Selection.toString() uses the line breaks of the platform in Firefox (e.g. '\r\n' for Windows).
             </action>
